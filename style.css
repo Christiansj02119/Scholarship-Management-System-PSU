@@ -1,0 +1,113 @@
+body {
+    font-family: Arial;
+    background: #ffffff;
+    margin: 0;
+}
+
+header {
+    background: #1461aa;
+    color: #0c0c0c;
+    padding: 15px;
+    text-align: center;
+}
+
+
+
+.center {
+    display: flex;
+    flex-direction: column;   /* 🔥 FIX: stack text vertically */
+    justify-content: center;
+    align-items: center;
+    height: 70vh;             /* 🔥 FIX: vertical center */
+    text-align: center;
+}
+
+.center h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.center p {
+    font-size: 16px;
+    color: #000000;
+}   
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+input, select, button {
+    width: 80%;
+    margin-top: 10px;
+    padding: 8px;
+}
+
+button {
+    background: #3498db;
+    color: white;
+    border: none;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.pending { color: orange; }
+
+footer {
+    background: #1461aa;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 21px;
+}
+
+nav {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    display: flex;
+    gap: 20px;  
+    border-radius: 10px;    
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2b2929;
+    font-family: sans-serif;
+    padding: 8px 12px;
+    position: relative;
+}
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #007bff;
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* The clicked/active state */
+nav a.active {
+    color: #2b2929;
+    text-decoration: none;
+    width: 100%;    
+    
+}
