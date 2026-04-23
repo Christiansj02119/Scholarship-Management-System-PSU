@@ -15,10 +15,10 @@ header {
 
 .center {
     display: flex;
-    flex-direction: column;   /* 🔥 FIX: stack text vertically */
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 70vh;             /* 🔥 FIX: vertical center */
+    height: 70vh;
     text-align: center;
 }
 
